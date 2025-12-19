@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exclusive Mart</title>
+  <link rel="stylesheet" href="bootstrap-5.3.3-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- NAVBAR  -->
+  <nav class="navbar navbar-expand-sm border-bottom border-secondary-subtle">
+    <div class="container-fluid d-flex align-items-center justify-content-between">
+
+      <!-- Brand Name -->
+      <a class="navbar-brand fw-bold" href="index.html">Exclusive</a>
+
+      <!-- Toggle Button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Collapsible Menu -->
+      <div class="collapse navbar-collapse justify-content-center text-center" id="navbarNavDropdown">
+        <ul class="navbar-nav fw-semibold">
+          <li class="nav-item px-3">
+            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item px-3">
+            <a class="nav-link active" href="contact.html">Contact</a>
+          </li>
+          <li class="nav-item px-3">
+            <a class="nav-link active" href="about.html">About</a>
+          </li>
+          <li class="nav-item px-3">
+            <a class="nav-link active" href="signup.html">Sign Up</a>
+          </li>
+
+
+          <!-- Right Side (Search & Icons) -->
+          <div class="d-flex align-items-center justify-content-center">
+            <input class="form form-control me-2" type="search" placeholder="what are you looking for ?"
+              aria-label="Search" style="max-width: 180px;">
+            <a href="wishlist.html" class="nav-link active">
+              <img src="images/Wishlist logo.png" alt="wishlist" height="30" class="ps-2">
+            </a>
+            <img src="images/Cart1.png" alt="cart" height="30" class="ps-2">
+            <img src="images/user.png" alt="user" height="30" class="ps-2">
+          </div>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- HERO SECTION  -->
+  <div class="container-fluid">
+    <div class="row">
+      <!-- Sidebar -->
+      <nav class="col-md-3 col-lg-2 d-md-block bg-body-secondary border-end  ">
+        <div class="position-sticky">
+          <ul class="nav flex-column fw-semibold">
+            <li class="nav-item">
+              <a class="nav-link text-dark d-flex justify-content-between" href="#">Woman’s Fashion <span>›</span></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark d-flex justify-content-between" href="#">Men’s Fashion <span>›</span></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="#">Electronics</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="#">Home & Lifestyle</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="#">Medicine</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="#">Sports & Outdoor</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="#">Baby’s & Toys</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="#">Groceries & Pets</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="#">Health & Beauty</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- Hero Section -->
+      <div class="col-md-9 col-lg-10">
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="images/hero-img.png" alt="Slide" class="w-100">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <hr><br>
+
+  <!--  SECOND SECTION  -->
+  <div class="d-flex justify-content-between align-items-center mt-5 mx-5">
+    <h5 class="wr-2 fw-semibold text-danger">TODAY'S</h5>
+    <button type="button" class="btn btn-outline-secondary fw-bold">See All</button>
+  </div>
+  <h1 class="mx-5 wr-2 fw-bold ">FLASH SALES</h1>
+  <!-- home Row 1  -->
+  <div class="row g-4 shadow rounded m-5">
+    <!-- Card 1 -->
+    <div class="col-md-6 col-lg-3">
+      <div class="card border-0 shadow-sm">
+        <div class="position-relative">
+          <span class="badge bg-danger position-absolute top-0 start-0 m-2">-35%</span>
+          <button class="btn btn-light position-absolute top-0 end-0 m-2 border rounded-circle">🗑</button>
+          <img src="images/gameplay.png" class="card-img-top img-fluid rounded" alt="Gucci Bag">
+        </div>
+        <div class="card-body text-center">
+          <h6 class="card-title">Game Pad</h6>
+          <p class="text-danger fw-bold">$960 <span class="text-muted text-decoration-line-through">$1160</span></p>
+          <button class="btn btn-dark w-100">🛒 Add To Cart</button>
+        </div>
+      </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="col-md-6 col-lg-3">
+      <div class="card border-0 shadow-sm">
+        <div class="position-relative">
+          <button class="btn btn-light position-absolute top-0 end-0 m-2 border rounded-circle">🗑</button>
+          <img src="images/keyboard.png" class="card-img-top img-fluid rounded" alt="Jacket">
+        </div>
+        <div class="card-body text-center">
+          <h6 class="card-title">Colorful Keyboard</h6>
+          <p class="text-danger fw-bold">$750</p>
+          <button class="btn btn-dark w-100">🛒 Add To Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-md-6 col-lg-3">
+      <div class="card border-0 shadow-sm">
+        <div class="position-relative">
+          <button class="btn btn-light position-absolute top-0 end-0 m-2 border rounded-circle">🗑</button>
+          <img src="images/LCD.png" class="card-img-top img-fluid rounded" alt="Jacket">
+        </div>
+        <div class="card-body text-center">
+          <h6 class="card-title">Premium LCD</h6>
+          <p class="text-danger fw-bold">$750</p>
+          <button class="btn btn-dark w-100">🛒 Add To Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col-md-6 col-lg-3">
+      <div class="card border-0 shadow-sm">
+        <div class="position-relative">
+          <button class="btn btn-light position-absolute top-0 end-0 m-2 border rounded-circle">🗑</button>
+          <img src="images/chair.png" class="card-img-top img-fluid rounded" alt="Jacket">
+        </div>
+        <div class="card-body text-center">
+          <h6 class="card-title">Wooden Chair</h6>
+          <p class="text-danger fw-bold">$750</p>
+          <button class="btn btn-dark w-100">🛒 Add To Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="d-grid gap-2 col-3 mx-auto">
+  <button type="button" class="btn btn-danger ">View All Products</button>
+</div>
+  </div>
+
+   <!-- HERO SECTION 2  -->
+  <!--  Header -->
+  <div class="mt-5 mx-5">
+    <h5 class="wr-2 fw-semibold text-danger">Our Products</h5>
+    <h1 class=" wr-2 fw-bold ">Explore Our Products</h1>
+  </div>
+ 
+  <!-- home Row 1  -->
+  <div class="row g-4 shadow rounded m-5">
+    <!-- Card 1 -->
+    <div class="col-md-6 col-lg-3">
+      <div class="card border-0 shadow-sm">
+        <div class="position-relative">
+          <span class="badge bg-danger position-absolute top-0 start-0 m-2">-35%</span>
+          <button class="btn btn-light position-absolute top-0 end-0 m-2 border rounded-circle">🗑</button>
+          <img src="images/dogfood.png" class="card-img-top img-fluid rounded" alt="Gucci Bag">
+        </div>
+        <div class="card-body text-center">
+          <h6 class="card-title">DSLR Camera</h6>
+          <p class="text-danger fw-bold">$960 <span class="text-muted text-decoration-line-through">$1160</span></p>
+          <button class="btn btn-dark w-100">🛒 Add To Cart</button>
+        </div>
+      </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="col-md-6 col-lg-3">
+      <div class="card border-0 shadow-sm">
+        <div class="position-relative">
+          <button class="btn btn-light position-absolute top-0 end-0 m-2 border rounded-circle">🗑</button>
+          <img src="images/camera.png" class="card-img-top img-fluid rounded" alt="Jacket">
+        </div>
+        <div class="card-body text-center">
+          <h6 class="card-title">Pet Dog Food</h6>
+          <p class="text-danger fw-bold">$750</p>
+          <button class="btn btn-dark w-100">🛒 Add To Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-md-6 col-lg-3">
+      <div class="card border-0 shadow-sm">
+        <div class="position-relative">
+          <button class="btn btn-light position-absolute top-0 end-0 m-2 border rounded-circle">🗑</button>
+          <img src="images/laptop.png" class="card-img-top img-fluid rounded" alt="Jacket">
+        </div>
+        <div class="card-body text-center">
+          <h6 class="card-title">laptop</h6>
+          <p class="text-danger fw-bold">$750</p>
+          <button class="btn btn-dark w-100">🛒 Add To Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col-md-6 col-lg-3">
+      <div class="card border-0 shadow-sm">
+        <div class="position-relative">
+          <span class="badge bg-success position-absolute top-0 start-0 m-2">NEW</span>
+          <button class="btn btn-light position-absolute top-0 end-0 m-2 border rounded-circle">🗑</button>
+          <img src="images/skincare.png" class="card-img-top img-fluid rounded" alt="Jacket">
+        </div>
+        <div class="card-body text-center">
+          <h6 class="card-title">skincare</h6>
+          <p class="text-danger fw-bold">$750</p>
+          <button class="btn btn-dark w-100">🛒 Add To Cart</button>
+        </div>
+      </div>
+    </div>
+
+
+
+ <!-- home Row 2 -->
+<!-- Card 1 -->
+<div class="col-md-6 col-lg-3">
+  <div class="card border-0 shadow-sm">
+    <div class="position-relative">
+      <span class="badge bg-success position-absolute top-0 start-0 m-2">NEW</span>
+      <button class="btn btn-light position-absolute top-0 end-0 m-2 border rounded-circle">🗑</button>
+      <img src="images/car.png" class="card-img-top img-fluid rounded" alt="Gucci Bag">
+    </div>
+    <div class="card-body text-center">
+      <h6 class="card-title">kids car</h6>
+      <p class="text-danger fw-bold">$960 <span class="text-muted text-decoration-line-through">$1160</span></p>
+      <button class="btn btn-dark w-100">🛒 Add To Cart</button>
+    </div>
+  </div>
+</div>
+<!-- Card 2 -->
+<div class="col-md-6 col-lg-3">
+  <div class="card border-0 shadow-sm">
+    <div class="position-relative">
+      <button class="btn btn-light position-absolute top-0 end-0 m-2 border rounded-circle">🗑</button>
+      <img src="images/bookshelf.png" class="card-img-top img-fluid rounded" alt="Jacket">
+    </div>
+    <div class="card-body text-center">
+      <h6 class="card-title">Book shelf</h6>
+      <p class="text-danger fw-bold">$750</p>
+      <button class="btn btn-dark w-100">🛒 Add To Cart</button>
+    </div>
+  </div>
+</div>
+
+<!-- Card 3 -->
+<div class="col-md-6 col-lg-3">
+  <div class="card border-0 shadow-sm">
+    <div class="position-relative">
+      <span class="badge bg-success position-absolute top-0 start-0 m-2">NEW</span>
+      <button class="btn btn-light position-absolute top-0 end-0 m-2 border rounded-circle">🗑</button>
+      <img src="images/shoes.png" class="card-img-top img-fluid rounded" alt="Jacket">
+    </div>
+    <div class="card-body text-center">
+      <h6 class="card-title">Yellow shoes</h6>
+      <p class="text-danger fw-bold">$750</p>
+      <button class="btn btn-dark w-100">🛒 Add To Cart</button>
+    </div>
+  </div>
+</div>
+
+<!-- Card 4 -->
+<div class="col-md-6 col-lg-3">
+  <div class="card border-0 shadow-sm">
+    <div class="position-relative">
+      <button class="btn btn-light position-absolute top-0 end-0 m-2 border rounded-circle">🗑</button>
+      <img src="images/jacket.png" class="card-img-top img-fluid rounded" alt="Jacket">
+    </div>
+    <div class="card-body text-center">
+      <h6 class="card-title">Quilted Satin Jacket</h6>
+      <p class="text-danger fw-bold">$750</p>
+      <button class="btn btn-dark w-100">🛒 Add To Cart</button>
+    </div>
+  </div>
+</div>
+  </div>
+  <div class="d-grid gap-2 col-3 mx-auto">
+  <button type="button" class="btn btn-danger ">View All Products</button>
+</div>
+  </div>
+
+<!-- NEW SECTION STARTED  -->
+
+<!--  (1 Row) -->
+<div class="container my-5 px-3">
+<div class="row text-center g-4 my-5 ">
+  <div class="col-lg-4 col-md-6">
+    <img src="images/sec4one.png" class="about-c  img-fluid rounded w-100 shadow rounded" alt="Image 5">
+  </div>
+  <div class="col-lg-4 col-md-6 ">
+    <img src="images/sec4two.png" class="about-c  img-fluid rounded w-100 shadow rounded" alt="Image 6">
+  </div>
+  <div class="col-lg-4 col-md-6 ">
+    <img src="images/sect4three.png" class="about-c  img-fluid rounded w-100 shadow rounded" alt="Image 7">
+  </div>
+
+</div>
+</div>
+
+<!-- FOOTER  -->
+
+<footer class="bg-dark text-white py-5">
+    <div class="container">
+        <div class="row ">
+            <!-- Exclusive Section -->
+            <div class="col-md-3 ">
+                <h5>Exclusive</h5>
+                <p class="mb-1">Subscribe</p>
+                <p>Get 10% off your first order</p>
+                <div class="input-group">
+                    <input type="email" class="form-control" placeholder="Enter your email">
+                    <button class="btn btn-light">&gt;</button>
+                </div>
+            </div>
+
+            <!-- Support Section -->
+            <div class="col-md-3">
+                <h5>Support</h5>
+                <p class="mb-1">111 Bijoy Sarani, Dhaka,</p>
+                <p class="mb-1">DH 1515, Bangladesh.</p>
+                <p class="mb-1">
+                    <a href="mailto:exclusive@gmail.com" class="text-white text-decoration-none">exclusive@gmail.com</a>
+                </p>
+                <p>
+                    <a href="tel:+8801588888999" class="text-white text-decoration-none">+88015-88888-9999</a>
+                </p>
+            </div>
+
+            <!-- Account Section -->
+            <div class="col-md-2 footer-link">
+                <h5>Account</h5>
+                <p><a href="#" class="text-white text-decoration-none  ">My Account</a></p>
+                <p><a href="login.html" class="text-white text-decoration-none ">Login / Register</a></p>
+                <p><a href="#" class="text-white text-decoration-none ">Cart</a></p>
+                <p><a href="wishlist.html" class="text-white text-decoration-none">Wishlist</a></p>
+                <p><a href="#" class="text-white text-decoration-none ">Shop</a></p>
+            </div>
+
+            <!-- Quick Links Section -->
+            <div class="col-md-2 footer-link">
+                <h5>Quick Link</h5>
+                <p><a href="#" class="text-white text-decoration-none">Privacy Policy</a></p>
+                <p><a href="#" class="text-white text-decoration-none">Terms Of Use</a></p>
+                <p><a href="#" class="text-white text-decoration-none">FAQ</a></p>
+                <p><a href="contact.html" class="text-white text-decoration-none">Contact</a></p>
+            </div>
+
+            <!-- Download App Section -->
+            <div class="col-md-2">
+                <h5>Download App</h5>
+                <p>Save $3 with App New User Only</p>
+                <div class="d-flex flex-row">
+                    <img src="images/Qrcode.png" alt="QR Code" class="mb-2 d-block">
+                    <div class="d-flex flex-column justify-content-center">
+                        <a href="#"><img src="images/googleplay.png" alt="Google Play" class="d-block mb-2"></a>
+                        <a href="#"><img src="images/appstore.png" alt="App Store" class="d-block"></a>
+                    </div>
+                </div>
+
+                <div class="mt-3">
+                    <a href="https://www.facebook.com/" class="text-white me-2"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-white me-2"><i class="bi bi-twitter"></i></a>
+                    <a href="#" class="text-white me-2"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <hr class="border-light">
+        <p class="text-center mb-0">&copy; Copyright Rimel 2022. All rights reserved</p>
+    </div>
+</footer>
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+  <script src="bootstrap-5.3.3-dist/js/bootstrap.min.js"></script>
+
+</body>
+
+</html>
